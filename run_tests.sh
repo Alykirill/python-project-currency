@@ -5,5 +5,5 @@
 #     https://github.com/Neuraxio
 #     https://github.com/guillaume-chevalier
 # License: CC0-1.0 (Public Domain)
-py.test --cov=project/ testing/
+py.test --cov=. tests/
 
